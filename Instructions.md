@@ -180,4 +180,4 @@ Wait for the install to finish - this may take a little while.
 
 ***
 
-Special thanks to Elaine Ye (@Elaineyex) and Rachel Yan (@RachelYan49) for their contribution to imporving this instruction! 
+Special thanks to Elaine Ye ([@Elaineyex](https://github.com/rudeboybert/fivethirtyeight/pull/47)) and Rachel Yan ([@RachelYan49](https://github.com/rudeboybert/fivethirtyeight/pull/48)) for their contribution to improving this instruction! 
