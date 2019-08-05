@@ -31,11 +31,7 @@ $ git config --global user.name Starryz
 
 ## Processing Data - an example
 
-* ~~Download data from [Original 538 Data](https://github.com/fivethirtyeight/data)~~ Download this example .csv file.
-* ~~After knowing which dataset to process (?), copy the original dataset folder from `data-master` folder, and paste to `fivethirtyeight > data-raw`~~
-* Create a new folder in `data-raw/` called `BLAH` and move the .csv here.
-
-* Under the current directory, open a new `R Script` and name it `process_data_set_yourname.R` (e.g. `process_data_set_starry.R`) and **put it in the `R/` folder**, and load the following packages at the beginning of the script (remember to run them!): 
+* Under the current directory, open a new **`R Script`** **(not .Rmd)** and name it `process_data_set_yourname.R` (e.g. `process_data_set_starry.R`) and **put it in the `R/` folder**, and load the following packages at the beginning of the script (remember to run them!): 
 
 ```
 library(tidyverse)
@@ -43,6 +39,11 @@ library(stringr)
 library(lubridate)
 library(janitor)
 library(usethis)
+```
+
+Then, run the following code to read our test dataset `fruit_basket`:
+```
+fruit_basket <- read_csv("data-raw/test_folder/fruit_basket.csv")
 ```
 
 ### Read dataset and "tame" dataset 
