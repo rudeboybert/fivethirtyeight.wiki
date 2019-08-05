@@ -1,6 +1,6 @@
 ## "Forking" and "cloning" your own copy of repository
 
-* Setting GitHub username and email globally on your computer:
+*Setting GitHub username and email globally on your computer:*
 
 1) Open your terminal. Here's how: 
 
