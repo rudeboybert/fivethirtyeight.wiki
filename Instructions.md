@@ -177,3 +177,7 @@ Wait for the install to finish - this may take a little while.
 * Click on `Push` (the green up arrow on the upper right), and wait for your push to finish. 
 
 * Make a new pull request from **your** repository to Albert's. Here's [how](https://help.github.com/en/articles/creating-a-pull-request).
+
+***
+
+Special thanks to Elaine Ye (@Elaineyex) and Rachel Yan (@RachelYan49) for their contribution to imporving this instruction! 
