@@ -1,1 +1,1 @@
-Welcome to the fivethirtyeight wiki! Click on "Instructions" in the right-hand menu bar for instructions on how to add new datasets to the 538 package.
+Welcome to the fivethirtyeight wiki! Click on "Instructions" in the right-hand "pages" bar for instructions on how to add new datasets to the 538 package.
