@@ -22,7 +22,7 @@ $ git config --global user.name Starryz
 
 
 * Fork data from [Albert's repository for FiveThirtyEight](https://github.com/rudeboybert/fivethirtyeight/)
-![](images_for_guide/1_fork.png)
+![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/1_fork.png)
 
 * Go to **your** forked repository, click the green `clone or download`, then click the circled  button to copy the URL of the repository
 ![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/2_clone.png)
