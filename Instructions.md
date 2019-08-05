@@ -1,20 +1,29 @@
 ## "Forking" and "cloning" your own copy of repository
 
 * Setting GitHub username and email globally on your computer:
-    1) Open your terminal. Here's how on [windows](https://www.quora.com/How-do-I-open-terminal-in-windows) and [macOS](https://macpaw.com/how-to/use-terminal-on-mac)
-    2) In your terminal, copy each line and change the **Github username** and **Github registering email** to your own info **without the quotation marks**, and hit `Enter` to run (**run one line at a time**):
-    ```
-    $ git config --global user.name "Mona Lisa"
-    * git config --global user.email "email@example.com"
-    ```
-    
-    For example, I would type and run the following:
-    ```
-    $ git config --global user.name Starryz
-    * git config --global user.email zhouyujiaa@gmail.com
-    ```
+
+1) Open your terminal. Here's how: 
+
+[How do I open terminal in windows?](https://www.quora.com/How-do-I-open-terminal-in-windows)
+
+[How to use the Terminal command line in macOS](https://macpaw.com/how-to/use-terminal-on-mac)
+
+2) In your terminal, copy each line and change the **Github username** and **Github registering email** to your own info **without the quotation marks**, and hit `Enter` to run (**run one line at a time**):
+```
+$ git config --global user.name "Mona Lisa"
+* git config --global user.email "email@example.com"
+```
+
+For example, I would type and run the following:
+```
+$ git config --global user.name Starryz
+* git config --global user.email zhouyujiaa@gmail.com
+```
+
+
 * Fork data from [Albert's repository for FiveThirtyEight](https://github.com/rudeboybert/fivethirtyeight/)
 ![](https://github.com/rudeboybert/fivethirtyeight/blob/master/images_for_guide/1_fork.png)
+
 * Go to **your** forked repository, click the green `clone or download`, then click the circled  button to copy the URL of the repository
 ![](https://github.com/rudeboybert/fivethirtyeight/blob/master/images_for_guide/2_clone.png)
 ![](https://github.com/rudeboybert/fivethirtyeight/blob/master/images_for_guide/3_copy_url.png)
@@ -25,6 +34,7 @@
 * ~~Download data from [Original 538 Data](https://github.com/fivethirtyeight/data)~~ Download this example .csv file.
 * ~~After knowing which dataset to process (?), copy the original dataset folder from `data-master` folder, and paste to `fivethirtyeight > data-raw`~~
 * Create a new folder in `data-raw/` called `BLAH` and move the .csv here.
+
 * Under the current directory, open a new `R Script` and name it `process_data_set_yourname.R` (e.g. `process_data_set_starry.R`) and **put it in the `R/` folder**, and load the following packages at the beginning of the script (remember to run them!): 
 
 ```
