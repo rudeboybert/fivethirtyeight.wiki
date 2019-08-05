@@ -117,10 +117,30 @@ OK, This gives us some basic background knowledge of this dataset: the article i
 
 To start the documentation, go to a new directory `fivethirtyeith > R` and create a new `R Script` called `data_yourname.R` (e.g. `data_starry.R`)
 
-To make things easier, I will just show the code I have for creating the documentation of `august_senate_polls` and what it ends up looking like. This should be reasonable self-explanable. You are more than welcome to copy and paste my code and change the corresponding content for your own dataset. 
+To make things easier, I will just show the code I have for creating the documentation of `august_senate_polls` and what it ends up looking like. This should be reasonable self-explanable. 
 ![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/10_doc_code.png)
 ![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/11a_doc.png)
 ![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/11b_doc.png)
+
+You are more than welcome to copy and paste my code and change the corresponding content for your own dataset. 
+```
+#' @format A data frame with 594 rows representing senate polls, and 11 variables:
+#' \describe{
+#'   \item{cycle}{the election year}
+#'   \item{state}{the state of the poll}
+#'   \item{senate_class}{the class of the senate}
+#'   \item{start_date}{the start date of the poll}
+#'   \item{end_date}{the end odate of the poll}
+#'   \item{dem_poll}{the percent of support for the Democrat during the poll}
+#'   \item{rep_poll}{the percent of support for the Republican during the poll}
+#'   \item{dem_result}{the result percent of support for the Democrat during the election}
+#'   \item{rep_result}{the result percent of support for the Republican during the election}
+#'   \item{error}{the difference between the percent of support of one party during the poll and the result percent of support for the same party during the election}
+#'   \item{absolute_error}{the absolutel value of the error value}
+#'   }
+#' @source Emerson College’s poll of registered voters \url{https://www.emerson.edu/sites/default/files/Files/Academics/ecp-tx-aug2018-pr.pdf}
+"august_senate_polls"
+```
 
 Some key points: 
 
