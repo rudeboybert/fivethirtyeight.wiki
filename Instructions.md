@@ -1,26 +1,18 @@
 ## "Forking" and "cloning" your own copy of repository
 
 * Setting GitHub username and email globally on your computer:
-
-1) Open your terminal. Here's how: 
-
-[How do I open terminal in windows?](https://www.quora.com/How-do-I-open-terminal-in-windows)
-
-[How to use the Terminal command line in macOS](https://macpaw.com/how-to/use-terminal-on-mac)
-
-2) In your terminal, copy each line and change the **Github username** and **Github registering email** to your own info **without the quotation marks**, and hit `Enter` to run (**run one line at a time**):
-```
-$ git config --global user.name "Mona Lisa"
-* git config --global user.email "email@example.com"
-```
-
-For example, I would type and run the following:
-```
-$ git config --global user.name Starryz
-* git config --global user.email zhouyujiaa@gmail.com
-```
-
-
+    1) Open your terminal. Here's how on [windows](https://www.quora.com/How-do-I-open-terminal-in-windows) and [macOS](https://macpaw.com/how-to/use-terminal-on-mac)
+    2) In your terminal, copy each line and change the **Github username** and **Github registering email** to your own info **without the quotation marks**, and hit `Enter` to run (**run one line at a time**):
+    ```
+    $ git config --global user.name "Mona Lisa"
+    * git config --global user.email "email@example.com"
+    ```
+    
+    For example, I would type and run the following:
+    ```
+    $ git config --global user.name Starryz
+    * git config --global user.email zhouyujiaa@gmail.com
+    ```
 * Fork data from [Albert's repository for FiveThirtyEight](https://github.com/rudeboybert/fivethirtyeight/)
 ![](https://github.com/rudeboybert/fivethirtyeight/blob/master/images_for_guide/1_fork.png)
 
