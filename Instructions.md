@@ -180,4 +180,4 @@ Wait for the install to finish - this may take a little while.
 
 ***
 
-Special thanks to Elaine Ye ([@Elaineyex](https://github.com/Elaineyex) and Rachel Yan ([@RachelYan49](https://github.com/RachelYan49) for their contribution to improving this instruction! 
+Special thanks to Elaine Ye [@Elaineyex](https://github.com/Elaineyex) and Rachel Yan [@RachelYan49](https://github.com/RachelYan49) for their contribution to improving this instruction! 
